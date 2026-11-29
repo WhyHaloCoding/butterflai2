@@ -1,0 +1,32 @@
+HANDOFF
+turns: 40
+learns by: specific layman's example + supporting image
+domain: point processes | level: 3 | milestone: 4 not yet | anchor: time reversibility
+conditional intensity | claim: no | prior: none | end: unused | "no quote"
+history | claim: no | prior: none | end: introduced | "no quote"
+self-exciting process | claim: no | prior: none | end: deployed | "It is a selfexciting process because it uses the output from the previous second"
+Hawkes process | claim: no | prior: none | end: introduced | "no quote"
+Cox process | claim: no | prior: none | end: introduced | "no quote"
+branching ratio | claim: no | prior: none | end: introduced | "no quote"
+triggering kernel | claim: no | prior: none | end: deployed | "The h triggering kernel term is what makes it self exciting"
+time reversibility | claim: no | prior: none | end: introduced | "no quote"
+other deployed: marginal intensity, intensity function, inhomogeneous Poisson process, homogeneous Poisson process
+other open: sequential thinning, channel, immigrant, child, explosive, base rate, compensator, time-rescaling theorem, mesh, thinning, intensity surface, emission function, softplus
+domain: statistical inference | level: 3 | milestone: 3 reached | anchor: data leakage
+nested model | claim: no | prior: none | end: introduced | "no quote"
+data leakage | claim: no | prior: none | end: introduced | "no quote"
+degeneracy | claim: no | prior: none | end: introduced | "no quote"
+other deployed: ablation, redundant, model selection, generalization, log-likelihood, unconstrained parameterization, unbounded, expected value
+other open: arm, history gain, resolution floor, closed form, overfitting, in sample, held out, fold, metric gaming, leak, bound, candidate, paired difference, standard error, gauge freedom, latent variable, quadrature
+domain: solar cycle physics | level: 4 | milestone: 3 reached | anchor: active nest
+active nest | claim: no | prior: none | end: introduced | "no quote"
+solar rotation period | claim: no | prior: none | end: introduced | "no quote"
+other deployed: buoyancy threshold, drift track, onset
+other open: Waldmeier effect, clock, drift timescale, hemispheric asymmetry, belt, belt width, skewed profile, centroid, spread, emergence rate
+domain: machine learning | level: 2 | milestone: 3 not yet | anchor: feature engineering
+feature engineering | claim: no | prior: none | end: unused | "no quote"
+other deployed: activation function, epoch
+other open: validation set, neural field, multilayer perceptron, tensor, automatic differentiation, gradient descent, Adam optimizer, learning rate, initialization, conditioning, FiLM, conditioning scaler, seed
+domain: Python/NumPy programming | level: 2 | milestone: none | anchor: broadcasting
+other deployed: callable
+other open: broadcasting, aligned arrays, cached, mask, scalar, result object

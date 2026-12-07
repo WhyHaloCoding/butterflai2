@@ -1,0 +1,35 @@
+HANDOFF
+turns: 16
+learns by: specific layman's example + supporting image
+domain: point processes | level: 3 | milestone: 4 not yet | anchor: von Mises distribution
+marked point process | claim: no | prior: none | end: unused | "no quote"
+mark | claim: no | prior: none | end: introduced | "no quote"
+mark distribution | claim: no | prior: none | end: introduced | "no quote"
+ground process | claim: no | prior: none | end: unused | "no quote"
+unpredictable marks | claim: no | prior: none | end: unused | "no quote"
+circular density | claim: no | prior: none | end: introduced | "no quote"
+von Mises distribution | claim: no | prior: none | end: introduced | "no quote"
+wrapped Cauchy distribution | claim: no | prior: none | end: unused | "no quote"
+other deployed: self-exciting process, triggering kernel, marginal intensity, intensity function, inhomogeneous Poisson process, homogeneous Poisson process
+other open: concentration, co-location statistic, time reversibility, branching ratio, Hawkes process, Cox process, sequential thinning, conditional intensity, history, compensator, time-rescaling theorem, thinning, intensity surface, emission function
+domain: statistical inference | level: 4 | milestone: 4 reached | anchor: bandwidth selection
+selection function | claim: no | prior: none | end: deployed | "The selection function is 0 on half the graph, overrepresents on east"
+randomization null | claim: no | prior: none | end: introduced | "no quote"
+bandwidth selection | claim: no | prior: none | end: introduced | "no quote"
+other deployed: ablation, redundant, model selection, generalization, log-likelihood, unconstrained parameterization, unbounded, expected value
+other open: leave-one-out, nat, separate, data leakage, nested model, degeneracy, resolution floor, overfitting, held out, fold, leak, bound, candidate, paired difference, standard error, gauge freedom, latent variable, quadrature
+domain: solar cycle physics | level: 4 | milestone: 3 reached | anchor: central meridian distance
+Carrington longitude | claim: no | prior: none | end: introduced | "no quote"
+central meridian distance | claim: no | prior: none | end: misused | "I thought CMD was the point always used to define facing us"
+active longitude | claim: no | prior: none | end: unused | "no quote"
+advection | claim: no | prior: none | end: unused | "no quote"
+giant cell convection | claim: no | prior: none | end: unused | "no quote"
+other deployed: buoyancy threshold, drift track, onset
+other open: central meridian, active nest, solar rotation period, Waldmeier effect, hemispheric asymmetry, belt, belt width, emergence rate
+domain: machine learning | level: 2 | milestone: 3 not yet | anchor: feature engineering
+feature engineering | claim: no | prior: none | end: unused | "no quote"
+other deployed: activation function, epoch
+other open: validation set, neural field, multilayer perceptron, tensor, automatic differentiation, gradient descent, learning rate, initialization, conditioning, FiLM, seed
+domain: Python/NumPy programming | level: 2 | milestone: none | anchor: broadcasting
+other deployed: callable
+other open: broadcasting, aligned arrays, cached, mask, scalar, result object

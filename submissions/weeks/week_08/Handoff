@@ -1,0 +1,23 @@
+HANDOFF
+turns: 36
+learns by: concrete everyday example + supporting picture; define every term before using it
+domain: machine learning | level: 2 | milestone: none | anchor: hybrid model
+hybrid model | claim: no | prior: none | end: misused | "hybrid model gain would be the direct result of whatever exact featyre or parameter"
+Fourier features | claim: no | prior: none | end: introduced | no quote
+generative model | claim: no | prior: none | end: unused | no quote
+synthetic data | claim: no | prior: none | end: unused | no quote
+other deployed: conditioning row, unit, local minimum
+other open: correction (C), FiLM, capacity, width, depth, bias, warm start, Adam, momentum
+domain: statistical inference | level: 2 | milestone: none | anchor: none
+test set | claim: no | prior: none | end: unused | no quote
+pre-registration | claim: no | prior: none | end: unused | no quote
+other deployed: nested, attribute
+other open: ablation, reference, control, nats per hemicycle-year, loss, LOCO, catalog, menu
+domain: point processes | level: 2 | milestone: none | anchor: superposition
+superposition | claim: no | prior: none | end: introduced | no quote
+other deployed: none
+other open: history term
+domain: solar cycle physics | level: 2 | milestone: none | anchor: none
+other deployed: none
+other open: area record, previous-cycle amplitude
+

@@ -17,7 +17,7 @@ conventions: time is `s`, years since a hemispheric cycle's 15° latitude crossi
 ### Student
 
 length:
-Terminology I can already use:
+Terminology I can already use: I know a little bit about machine learning and solar physics. 
 
 ### Instructions
 
